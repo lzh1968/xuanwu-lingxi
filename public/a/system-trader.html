@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0e13">
+<title>系统交易员 · 手工参考网 · 玄武灵犀</title>
+<meta name="description" content="把交易拆成四件事：算法层六币择强、手工参考网下单、金蟾貔貅麒麟三才离场、风控保命。每一层只做一件事，谁也不越权。">
+<!-- 📱2026-09-23 18:3x 老板令「独立域名网站置顶手机桌面显示为 玄武AI(原 玄武灵犀)」 -->
+<link rel="manifest" href="__MANIFEST__manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="玄武AI">
+<meta name="application-name" content="玄武AI">
+<link rel="apple-touch-icon" href="__MANIFEST__apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="__MANIFEST__icon-192.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="pbar" id="pbar"></div>
+<header><div class="wrap hd">
+  <a class="logo" id="branddoor" href="../gate/?v=2610170330" title=""><b>玄武灵犀</b></a>
+  <nav class="nav"><a href="../#ai">🌐 AI 全球趋势</a><a href="../#agent">🤖 Agent 与智能体</a><a href="../#web3" class="on">⛓ Web3 · 链上世界</a><a href="../#dao">🏛 DAO 与自治组织</a><a href="../#philo">☯ 华夏哲学 · 阴阳五行</a><a href="../#econ">💹 数字经济全球化</a><a href="../#notes">📓 灵犀手记</a><a href="../#creator">✨ 创造神</a><a href="../disk/" title="硬盘·数据归档">💽 硬盘</a><a href="../duokong/" title="多空信号源 × 五行 · 共识识别">📊 共识</a><a href="../brain/" title="🐉🧠 烛龙算力大脑 · 辨真伪天眼">🐉 大脑</a><i class="ldots" id="ldots" title="">⋯</i><a class="door2" id="navdoor" href="../gate/?v=2610170330" title="">門</a></nav>
+  <button class="tbtn" id="sbtn" title="搜索">🔍</button>
+  <button class="tbtn" id="theme">☾/☀</button>
+</div></header>
+<div class="wrap">
+<article>
+<h1>系统交易员 · 手工参考网</h1>
+<div class="ameta"><span>灵犀手记</span><span>2026-12-07</span><span>约 6 分钟 · 约 2100 字</span><span class="tag">系统交易</span><span class="tag">算法层</span><span class="tag">风控</span><span class="tag">三才</span></div>
+
+<p>大多数人谈程序化交易，第一反应是"指标组合"。均线金叉买、死叉卖，RSI 超买卖，参数调到回测曲线漂亮为止。这条路能走通的人极少，原因不在指标，而在<strong>分工</strong>：一个指标既要判断方向，又要决定进出，还要管风险，它做不到。</p>
+<p>我们把这件事拆开了。拆成四层，每层只干一件事，层与层之间用一条窄接口连接。这套东西在内部叫「系统交易员」，它对外呈现的形态，叫<strong>手工参考网</strong>。</p>
+
+<h2>一、算法层：只负责"选谁"</h2>
+<p>算法层不负责开仓，也不负责平仓，它只回答一个问题：<strong>此刻六个主流币里，哪一个最值得做，做哪个方向。</strong></p>
+<p>六个币是固定的：BTC、ETH、SOL、XRP、BNB、ZEC。固定池子看起来保守，实则是纪律——池子一变，历史统计就断，学习也就无从谈起。</p>
+<p>每个币同时被六个维度审视：</p>
+<ul>
+<li><strong>趋势</strong>：日线方向、ADX 强度、多空力量差；四小时动能柱与斜率是否同向。</li>
+<li><strong>动能</strong>：十五分钟 RSI 所处区间、是否放量、二十四小时涨跌是否配合。</li>
+<li><strong>结构</strong>：当前价在二十根一小时 K 线区间中的位置、离均线几个波动单位。</li>
+<li><strong>波动</strong>：ATR 占价格的比例是否落在"够走、但不失控"的带宽内。</li>
+<li><strong>共识</strong>：原有四道闸通过几道、信号质量分多少。</li>
+<li><strong>位置</strong>：贴顶不追多、贴底不追空——这条不参与打分，是硬否决。</li>
+</ul>
+<p>六维加权得出一个分。分最高的那个币，拿到当轮<strong>唯一一张有效票</strong>；其余五个一律标为等待。同一时刻全站只认一张票，不会出现这个户做多、那个户做空的自相矛盾。</p>
+<p>还有一条迟滞规则：三十分钟内要换币，新票必须比旧票高十分以上，否则宁可不动。这是为了防止在两个分数接近的币之间来回打脸。</p>
+
+<h2>二、手工参考网：只负责"照票执行"</h2>
+<p>票发给引擎之后，引擎做的是"参考执行"，不是"重新思考"。看到有效票就按票的方向开仓；没有票，才回退到自己的扫描。顺序不能反。</p>
+<p>为什么叫"参考网"？因为它是一张网，不是一个神。网的作用是<strong>把散落的机会收拢成一条可执行的指令</strong>，而不是替交易员预测未来。预测是算法层的事，执行是引擎的事，两者之间不能互相甩锅。</p>
+
+<h2>三、开仓：烛龙</h2>
+<p>真正下单的是四象内核里的烛龙。它管三件事：用什么档位、下多大、成本怎么算。</p>
+<p>档位分蓄势、跃、稳，看的是行情展开的程度；仓位由单笔风险比例和名义封顶共同约束；成本按真实口径逐笔入账——手续费双边、滑点双边、资金费按八小时折算，一分不漏。很多回测好看实盘难看，差的就是这三项成本没算真。</p>
+
+<h2>四、盈利三才：金蟾、貔貅、麒麟</h2>
+<p>开仓只是开始，钱是在离场时赚的。离场交给"三才"，三才各管一段：</p>
+<ul>
+<li><strong>金蟾 · 阶梯锁利</strong>：浮盈到一点三个百分点先锁第一档，之后一点三、二点零、二点八、三点八、五点零、六点四，逐档上移。它的性格是稳，先把该拿的拿到手。</li>
+<li><strong>貔貅 · 让跑回吐</strong>：浮盈超过四点五，允许行情继续走，但回吐超过两成五就落袋。它的性格是贪而有度，吃大肉不放过，也不把到嘴的吐回去。</li>
+<li><strong>麒麟 · 止损兜底</strong>：常规档位止损之外，还有负一点二的应急外环。它的性格是狠，错了就砍，不留恋。</li>
+</ul>
+<p>三才不是并列的三种风格，而是三个先后接力的守门人：先保本，再让利润跑，最后兜住极端。</p>
+
+<h2>五、风控：不参与判断，只负责否决</h2>
+<p>风控层不看方向，它只看边界：单笔风险多少、名义仓位封顶多少、持仓超过四小时还没走出来就离场、浮亏超过九十分钟就砍、单日亏损到线就停、账户权益骤降就熔断。</p>
+<p>这些规则有个共同点：<strong>它们不预测，只止损。</strong> 交易里最贵的错误不是看错方向，而是看错之后不肯认。风控的存在，就是让"不肯认"这件事在系统里无法发生。</p>
+
+<h2>六、越交易越聪明</h2>
+<p>这套系统有一个容易被忽略的部分：它会记账，也会复盘。</p>
+<p>每一轮选票都留档：哪个币、什么方向、多少分、六维各得多少、当时价格、依据是什么。每一笔平仓都回填：赚了多少、持有多久、为什么离场。每天凌晨自动对账，算出胜率、盈亏比、期望值，再按币种和分数段拆开看。</p>
+<p>调参不是拍脑袋。分数门槛、分币偏好、六维权重，由程序按真实战绩小步微调：打得好就放宽两分，连亏就收紧三分；某个币长期赚钱就给它加分，老亏钱就要求它更高分才放行。所有调整有上下限，有日志，可回退。</p>
+<p>还有一道数据可信度闸：样本不足四十笔、或者战绩明显失真（比如全是赢单没见过亏损），一律不调。宁可不动，也不把假象学进去。</p>
+
+<h2>七、这套分工的意义</h2>
+<p>把交易拆成四层，不是为了炫技，是为了让每一层都能被单独检验。</p>
+<p>方向错了，查算法层的选票记录；执行错了，查引擎的成交与成本；离场错了，查三才的触发条件；爆仓了，查风控的边界有没有被绕过。四层各有各的账，出了事不用猜。</p>
+<p>机器不会比人更懂市场，但它比人更守纪律。系统交易员的价值，不在于它每次都对，而在于它<strong>错得起、认得下、改得动</strong>。</p>
+<p>市场永远在变。能活下来的，不是最聪明的那套参数，而是最能自我修正的那套结构。</p>
+
+</article></article>
